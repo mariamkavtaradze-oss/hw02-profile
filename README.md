@@ -1,4 +1,3 @@
-PS C:\Users\Lenovo\Desktop\10x-js\hw02-profile> node profile.js
 Hello, 
 my name is Mariam Kavtaradze, 
 I am 30 years old and I live in Batumi, Georgia.
@@ -11,4 +10,3 @@ Am I optimistic? true
 string
 number
 boolean
-PS C:\Users\Lenovo\Desktop\10x-js\hw02-profile> 
